@@ -27,7 +27,7 @@ if not secret_key:
 app.add_middleware(
     SessionMiddleware,
     secret_key=secret_key,
-    max_age=3600,
+    max_age=604800,  # 7 days in seconds
     same_site="lax",
     https_only=False,
 )
